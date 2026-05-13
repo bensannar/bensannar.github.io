@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salma BENSANNAR | CV Interactif</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+    <div id="cursor-heart"></div>
+    <div id="stars"></div>
+
+    <nav class="navbar">
+        <div class="logo">bensannar</div>
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <h3 class="hi-text">Hi I am</h3>
+                <h1 class="main-name">
+                    <span class="first-name">SALMA</span><br>
+                    <span class="last-name">BENSANNAR</span>
+                </h1>
+                <p class="hero-description">
+                    Étudiante en 2ème année MIP — Option Informatique à la Faculté des Sciences Semlalia Marrakech. Passionnée par le développement web, les robots intelligents et la création de projets innovants.
+                </p>
+                <div class="connect-us">
+                    <a href="https://instagram.com/salmabensannar" target="_blank" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com/bensannar" target="_blank" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:salmabensannar@gmail.com" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+212723471909" class="social-icon">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-talk">Mes Projets</a>
+                    <a href="#contact" class="btn-portfolio">Contact</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image">
+                    <div class="blob-bg"></div>
+                   <img src="./salmaa.jpg"
+alt="Salma Bensannar"
+class="img-main">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="about-container">
+            <h2 class="about-title">À propos de moi <span>✨</span></h2>
+            <div class="about-content-box">
+                <p class="about-line"><i class="fas fa-graduation-cap"></i> Étudiante en 2ème année MIP - Option Informatique à la FSSM de Marrakech.</p>
+                <p class="about-line"><i class="fas fa-heart"></i> Passionnée par le monde digital, le design créatif et les nouvelles technologies.</p>
+                <p class="about-line"><i class="fas fa-palette"></i> Artiste dans l'âme, j'aime exprimer ma créativité à travers le dessin et les couleurs.</p>
+                <p class="about-line"><i class="fas fa-running"></i> Sportive et dynamique, j'ai fièrement porté les couleurs de l'équipe Amjad Wydad.</p>
+                <p class="about-line"><i class="fas fa-robot"></i> Mon grand rêve : Concevoir des robots pour créer un hôpital intelligent et futuriste.</p>
+                <p class="about-line"><i class="fas fa-lightbulb"></i> Toujours prête à relever de nouveaux défis et à apprendre pour aider l'humanité.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Langages</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>HTML / CSS</span><span class="percentage">90%</span></div>
+                            <div class="progress-bar"><div class="progress-line" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>Python</span><span class="percentage">60%</span></div>
+                            <div class="progress-bar"><div class="progress-line" data-width="60%"></div></div>
+                        </div>
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>JavaScript</span><span class="percentage">75%</span></div>
+                            <div class="progress-bar"><div class="progress-line" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill-unit">
+    <div class="skill-label"><span>C</span><span class="percentage">90%</span></div>
+    <div class="progress-bar"><div class="progress-line" data-width="90%"></div></div>
+</div>
+<div class="skill-unit">
+    <div class="skill-label"><span>C++</span><span class="percentage">30%</span></div>
+    <div class="progress-bar"><div class="progress-line" data-width="30%"></div></div>
+</div>
+                    </div>
+                </div>
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class="fas fa-cubes"></i>
+                        <h3>Frameworks</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>Node.js</span><span class="percentage">60%</span></div>
+                            <div class="progress-bar"><div class="progress-line" data-width="60%"></div></div>
+                        </div>
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>React</span><span class="percentage">60%</span></div>
+                            <div class="progress-bar"><div class="progress-line" data-width="60%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Base de données</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>MySQL</span><span class="percentage">65%</span></div>
+                            <div class="progress-bar"><div class="progress-line" data-width="65%"></div></div>
+                        </div>
+                        <div class="skill-unit">
+                            <div class="skill-label"><span>UML (Diagrammes)</span><span class="percentage">80%</span></div>
+                            <div class="progress-bar"><div class="progress-line"  data-width="85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="formation" class="section">
+    <div class="container">
+        <h2 class="section-title">Parcours Académique</h2>
+        
+        <div class="timeline-v2">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="date">2025 - Présent</span>
+                    <h3>DEUG II — Informatique</h3>
+                    <p class="school">FSSM — Marrakech</p>
+                    <p class="desc">Réorientation vers le digital et l'informatique pour explorer ma passion pour l'IA.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="date">2024</span>
+                    <h3>1ère Année — Mathématiques</h3>
+                    <p class="school">FSSM — Marrakech</p>
+                    <p class="desc">Formation rigoureuse en logique mathématique et résolution de problèmes complexes.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="date">2023</span>
+                    <h3>Baccalauréat SP</h3>
+                    <p class="school">Lycée Tassoute — Kelaâ des sraghna</p>
+                    <p class="desc">Obtention du baccalauréat sciences physiques avec une base solide en sciences.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Jeu en C++</h3>
+                        <p class="project-desc">Développement d'un jeu interactif en C++ (SFML) pour renforcer mes bases en algorithmique.</p>
+                        <div class="project-tech">
+                            <span><i class="fas fa-microchip"></i> C++</span>
+                            <span><i class="fas fa-project-diagram"></i> SFML</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Site EduLearn</h3>
+                        <p class="project-desc">Site web éducatif interactif avec un design moderne et responsive.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-html5"></i> HTML</span>
+                            <span><i class="fab fa-css3-alt"></i> CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- LANGUAGES CARD -->
+
+<div class="project-card languages-card">
+
+    <div class="project-content">
+
+        <h3>Langues</h3>
+
+        <p class="project-desc">
+            Les langues que je maîtrise pour communiquer et apprendre dans différents domaines.
+        </p>
+
+        <div class="circle-languages">
+
+            <!-- Arabic -->
+            <div class="circle-box">
+                <div class="circle arabic">
+                    <span>80%</span>
+                </div>
+                <p>Arabe</p>
+            </div>
+
+            <!-- French -->
+            <div class="circle-box">
+                <div class="circle french">
+                    <span>60%</span>
+                </div>
+                <p>Français</p>
+            </div>
+
+            <!-- English -->
+            <div class="circle-box">
+                <div class="circle english">
+                    <span>70%</span>
+                </div>
+                <p>Anglais</p>
+            </div>
+
+            <!-- Spanish -->
+            <div class="circle-box">
+                <div class="circle spanish">
+                    <span>20%</span>
+                </div>
+                <p>Espagnol</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Restons en contact</h3>
+                <div class="info-details">
+                    <div class="info-item"><i class="fas fa-envelope"></i><div><span>Email</span><p>salmabensannar@gmail.com</p></div></div>
+                    <div class="info-item"><i class="fab fa-whatsapp"></i><div><span>WhatsApp</span><p>+212 723-471909</p></div></div>
+                </div>
+                <div class="contact-social">
+                    <a href="https://github.com/bensannar" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+            <div class="contact-form-box">
+                <form id="contact-form">
+                    <div class="input-group"><input type="text" placeholder="Nom Complet" required></div>
+                    <div class="input-group"><input type="email" placeholder="Email" required></div>
+                    <div class="input-group"><textarea placeholder="Votre Message..." rows="5" required></textarea></div>
+                    <button type="submit" class="btn-send">Envoyer <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">Salma BENSANNAR</h2>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="footer-line"></div>
+            <p class="copyright">© 2026 Salma BENSANNAR — Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script type="text/babel" src="app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
